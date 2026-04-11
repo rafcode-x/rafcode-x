@@ -1,10 +1,11 @@
 # 💫 About Me:
 
-I’m currently working on: Content strategy and platform development for [travel.legoom.net](https://travel.legoom.net) and [legoom.net](https://legoom.net).
-I’m looking to collaborate on: Open-source editorial tools or lifestyle-centric web applications.
-I’m looking for help with: Mastering custom module development in Drupal.
-I’m currently learning: Drupal architecture and the Laravel ecosystem to build more robust content delivery systems.
-Ask me about: The intersection of long-form journalism and web technology, or the best supermarkets in any given city.
+I’m currently working on the content strategy and platform development for [travel.legoom.net](https://travel.legoom.net) and [legoom.net](https://legoom.net).
+I’m looking to collaborate on open-source editorial tools or lifestyle-centric web applications.
+I’m looking for help with mastering custom module development in Drupal.
+I’m currently learning Drupal architecture and the Laravel ecosystem to build more robust content delivery systems.
+Ask me about the intersection of long-form journalism and web technology, or anything about travelling in Japan or Southeast Asia!
+
 Fun fact: I bridge the gap between sophisticated literary prose and clean, efficient code.
 
 ## 🌐 Socials:

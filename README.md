@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-I’m currently working on: Content strategy and platform development for [travel.legoom.net](https://travel.legoom.net).
+I’m currently working on: Content strategy and platform development for [travel.legoom.net](https://travel.legoom.net) and [https://legoom.net](https://legoom.net).
 I’m looking to collaborate on: Open-source editorial tools or lifestyle-centric web applications.
 I’m looking for help with: Mastering custom module development in Drupal.
 I’m currently learning: Drupal architecture and the Laravel ecosystem to build more robust content delivery systems.
